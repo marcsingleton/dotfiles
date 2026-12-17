@@ -26,8 +26,8 @@ if [ ${functions[command_not_found_handler]} ]; then
 fi
 
 # path
-PATH+=:~/.local/bin/  # Add local user binaries
-PATH+=:/opt/local/bin/  # Add MacPorts directory
+PATH=~/.local/bin/:"$PATH"  # Add local user binaries
+PATH=/opt/homebrew/bin/:"$PATH"  # Add Homebrew directory
 export PATH
 
 # aliases
